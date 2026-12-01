@@ -1,0 +1,145 @@
+{
+ "validator": "validate/validate_extension.py",
+ "inputs": {
+  "results/extension/grab-seed1000.jsonl": "8350d80d37ccc0070b81effbc1596f12df013d4da74542ca8319836d8e244c25",
+  "results/extension/grab-seed1000.receipt.json.gz": "a16f6dd06abc9ea9047f67e8dee44520a2fd58158a5a861541c8592fb75759c0",
+  "results/extension/grab-seed1001.jsonl": "70b8a0b42d84a8e6456ff8a32a601f35774760c5d0602201adaaf0493e499cca",
+  "results/extension/grab-seed1001.receipt.json.gz": "92750e8261361f54d3e621cbf2b2321596974fdc3a25e3bd009b77253b50173a",
+  "results/extension/grab-seed1002.jsonl": "be96e0456d92f8160d3d55a54a946466e08b777ad7712e45c8e04f2d3495f0ee",
+  "results/extension/grab-seed1002.receipt.json.gz": "8d47767529ad223805203e016681a09f127433ff0fcde1a69f6791ffc3185e61",
+  "results/extension/grab-seed1003.jsonl": "076f7d122bdcb5046a5576e5e3c32303c1a4612bcfaf758e51c23ca1424efa17",
+  "results/extension/grab-seed1003.receipt.json.gz": "dc47ebfcb2a5a0bccee17b22fcd50c4f756c4e0aba8a34db77255b364a97545f",
+  "results/extension/grab-seed1004.jsonl": "99ce2767f751389d7ab9d6b7e0785ca8b5508dca4ae98c2ab85551307358afde",
+  "results/extension/grab-seed1004.receipt.json.gz": "f9df1e64811888e8a5a840e5fc9d77be0bd6ab5116addcb18d96da4a734311bc",
+  "results/extension/grab-seed1005.jsonl": "545702dd2e5a56003bff96c85d9204e49834fc8126fe36b5a4afd36c95992947",
+  "results/extension/grab-seed1005.receipt.json.gz": "925f99ca6614e65463d1aa9dd805a14cfda370429021487fa580ca5cbae937e0",
+  "results/extension/grab-seed1006.jsonl": "214bfb65ba550e2c853f27a169e33870f5dc34d4290d6a6dec5b5e3d46bd9f50",
+  "results/extension/grab-seed1006.receipt.json.gz": "c6015561f2f6b65f4082bb1dd58974e4069d0c72ff9cb9a6d3c9d957edbdf287",
+  "results/extension/progress.jsonl": "860c97e45bd9ac39645e3c72e95ecad9faa3dc5988d3f3fba65246a6854946a9",
+  "results/extension/rr-seed1000.jsonl": "7f6274dbaa9e2cc7680cb12f987b0b027f567c3b9c38ba0848ff3d252cb8aa94",
+  "results/extension/rr-seed1000.receipt.json.gz": "fc7846319f5da335ce43090fd9a4ccdcdfb915b4b1b252d0b266492442c600c2",
+  "results/extension/rr-seed1001.jsonl": "ad20fa0cfb0058617a1894b25bd4c657a5193327d95161463f69c4b0e0da91cf",
+  "results/extension/rr-seed1001.receipt.json.gz": "e8fcabdb121d5c17466fb3a71bbb948c3e3f4a25bd79b0bf2fcaa03936135833",
+  "results/extension/rr-seed1002.jsonl": "2a668116b37bfd9179456b84f80f4c04e45ae412d284a62eb084f746de68c15e",
+  "results/extension/rr-seed1002.receipt.json.gz": "c6cc40a2f7cf373cfb7a58bcf155112a216975033017205b507b6628f4ea00a6",
+  "results/extension/rr-seed1003.jsonl": "98afe4c2f350dc1f2b3d1e6aec7c3bfcaccaaa4157630bf39effcf63d27c6105",
+  "results/extension/rr-seed1003.receipt.json.gz": "641928974dcf372af689e38f88341ff8ade198e629f42346f13714ad7cc5502d",
+  "results/extension/rr-seed1004.jsonl": "5a57e75047f4e5836637af76ae1cd1a4d69c2ae9960647499f5c4bbc1e5583e1",
+  "results/extension/rr-seed1004.receipt.json.gz": "03566cbeef96b33898bf757784b6bd84cc92149d274428fe081a91d84a40912e",
+  "results/extension/rr-seed1005.jsonl": "a56fda3b5e0b92c5775b539640d90c898c0f6358ca60cdc91144f1a3f9015916",
+  "results/extension/rr-seed1005.receipt.json.gz": "a11951fa4e6ba9cc5ab05cfaea0435e1634bb3230fa20fe753f3de287b2dc883",
+  "results/extension/rr-seed1006.jsonl": "73962722a35c0b5d990e9a43aa582133c297a00a596bc37e6732b46c59333475",
+  "results/extension/rr-seed1006.receipt.json.gz": "391243d3994d74dee99a957abc3b753f556f697ff58ddd13498de1fba1aae746",
+  "results/extension/so-seed1000.jsonl": "d853fc1b498ffb344d94b72156de28edbeb0191f00c9047b95d2c94edd5d272d",
+  "results/extension/so-seed1000.receipt.json.gz": "9afd69a59e36a4c7422c2d9822dfc26411b9a98152fe677da22a5c6bac22e57b",
+  "results/extension/so-seed1001.jsonl": "8f17a3a535553c002be4bb531039581debc30950a6cdeac6b811f34e8a9215f3",
+  "results/extension/so-seed1001.receipt.json.gz": "f3d3472509b7a2e5a8d98393cbb0cfb77b845fdbe9670cdf0e7182af5ab8f596",
+  "results/extension/so-seed1002.jsonl": "59e2ebd4ffaafd92b5e2f6a7d01ca1b43e28bc3dbeaa4ba7d36778924a59dcba",
+  "results/extension/so-seed1002.receipt.json.gz": "9db94b24e1c8d135c6321e47377002f92f6bf068c8709e537a816a546dc70674",
+  "results/extension/so-seed1003.jsonl": "5a41d9730246714a75b69be63ee6abe2e9abdd6c048ea99ba3abbfb102c32ce6",
+  "results/extension/so-seed1003.receipt.json.gz": "18d00ec4c8dad9ef492bded000b1b91067b16888ad050f5746851f2155be320e",
+  "results/extension/so-seed1004.jsonl": "19f8aba949c99d8dc643c6274eb9bf25e44c6c2568e84871f5ab9fa6aa3b7061",
+  "results/extension/so-seed1004.receipt.json.gz": "3444eebcac4dc524efdf2d8c3157c9ddb7f528721903dc5b32af6821af9e01ed",
+  "results/extension/so-seed1005.jsonl": "3ec0dcd0b27eebe9232b385a9713f89503710af06819783f6aa879103920b9af",
+  "results/extension/so-seed1005.receipt.json.gz": "a4df53fac85377e9644d4498ce95229f165af0ba4ac136875c9a9d31f02a64a6",
+  "results/extension/so-seed1006.jsonl": "763bd617f17491658ccac7d780a6a0b3315ecfe08b6a3e7b1181fd47c52f7ef7",
+  "results/extension/so-seed1006.receipt.json.gz": "54d2d0bab0318d816fb5b549248f3ad4e20d3c5708eb501d8b0c74cdc91c5af9",
+  "results/extension-summary.json": "f7307a847ec9c9a80aae67d1e96b10ac12a76867124f38919c2999565b847775",
+  "results/freeze.json": "71c555769998fb1de0ab96426d91424551f2e215b5fd24dea33291f6535d5ea0"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "sealed files unchanged since freeze",
+   "ok": true,
+   "detail": "9 of 9 hashes match"
+  },
+  {
+   "name": "identity and epoch order (21 runs x 10 epochs)",
+   "ok": true,
+   "detail": "210 of 210 rows ok"
+  },
+  {
+   "name": "accuracies are counts over 60,000 train and 10,000 test images",
+   "ok": true,
+   "detail": "420 of 420 values are k/60000 or k/10000"
+  },
+  {
+   "name": "cohort is seeds 1000 to 1006, no extra run files",
+   "ok": true,
+   "detail": "seeds [1000, 1001, 1002, 1003, 1004, 1005, 1006], extra []"
+  },
+  {
+   "name": "receipts: exit 0, args, sealed src sha, stdout equals JSONL epoch 10",
+   "ok": true,
+   "detail": "21 of 21 receipts ok"
+  },
+  {
+   "name": "primary mean_D, sd, CI, half-width match summary",
+   "ok": true,
+   "detail": "recomputed mean 0.028684, CI 0.021975 to 0.035392"
+  },
+  {
+   "name": "sign counts, sign test p and verdict match",
+   "ok": true,
+   "detail": "7 of 7 positive, p = 0.015625"
+  },
+  {
+   "name": "mechanism and secondary counts match",
+   "ok": true,
+   "detail": "grab prefix below rr 7 of 7; so loss below rr 5 of 7"
+  },
+  {
+   "name": "per-seed D matches",
+   "ok": true,
+   "detail": "7 of 7 seeds"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder two epochs",
+   "rejected": true
+  },
+  {
+   "name": "score change on epoch 10 loss",
+   "rejected": true
+  },
+  {
+   "name": "membership change: drop seed 1006",
+   "rejected": true
+  },
+  {
+   "name": "membership change: add dev seed 0 file",
+   "rejected": true
+  },
+  {
+   "name": "label flip RR and GraB files",
+   "rejected": true
+  },
+  {
+   "name": "label flip with consistent method fields",
+   "rejected": true
+  },
+  {
+   "name": "test accuracy not a count over 10,000",
+   "rejected": true
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.028683700608495694,
+  "ci95": [
+   0.021975144856865594,
+   0.035392256360125794
+  ],
+  "sd_D": 0.007253702321528243,
+  "seeds_D_positive": 7,
+  "sign_test_p_two_sided": 0.015625,
+  "seeds_grab_prefix_below_rr": 7,
+  "seeds_so_loss_below_rr": 5,
+  "test_acc_grab_minus_rr": {
+   "mean": 0.006199999999999983,
+   "min": 0.0030999999999999917,
+   "max": 0.009000000000000008
+  }
+ }
+}

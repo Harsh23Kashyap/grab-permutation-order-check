@@ -1,0 +1,7 @@
+# Structural numbers only: identifiers and version labels, not results.
+# arXiv identifier of the paper
+2205.10733
+# figure number in "Figure 2(a)"
+2
+# license version in "CC BY 4.0"
+4.0

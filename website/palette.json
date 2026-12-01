@@ -1,0 +1,20 @@
+{"pairs": [
+ {"name": "light text on paper", "fg": "#22262a", "bg": "#f7f6f2", "kind": "text"},
+ {"name": "light muted text on paper", "fg": "#50565c", "bg": "#f7f6f2", "kind": "text"},
+ {"name": "light text on card", "fg": "#22262a", "bg": "#fdfcf9", "kind": "text"},
+ {"name": "light muted text on card", "fg": "#50565c", "bg": "#fdfcf9", "kind": "text"},
+ {"name": "light accent text on paper", "fg": "#28485c", "bg": "#f7f6f2", "kind": "text"},
+ {"name": "light paper text on accent button", "fg": "#f7f6f2", "bg": "#28485c", "kind": "text"},
+ {"name": "light GraB bar on card", "fg": "#28485c", "bg": "#fdfcf9", "kind": "ui"},
+ {"name": "light random reshuffling bar on card", "fg": "#6b7076", "bg": "#fdfcf9", "kind": "ui"},
+ {"name": "light control border on card", "fg": "#6b7076", "bg": "#fdfcf9", "kind": "ui"},
+ {"name": "dark text on ground", "fg": "#e7e5e0", "bg": "#15181b", "kind": "text"},
+ {"name": "dark muted text on ground", "fg": "#a7abb0", "bg": "#15181b", "kind": "text"},
+ {"name": "dark text on card", "fg": "#e7e5e0", "bg": "#1d2125", "kind": "text"},
+ {"name": "dark muted text on card", "fg": "#a7abb0", "bg": "#1d2125", "kind": "text"},
+ {"name": "dark accent text on ground", "fg": "#8db2c8", "bg": "#15181b", "kind": "text"},
+ {"name": "dark ground text on accent button", "fg": "#15181b", "bg": "#8db2c8", "kind": "text"},
+ {"name": "dark GraB bar on card", "fg": "#8db2c8", "bg": "#1d2125", "kind": "ui"},
+ {"name": "dark random reshuffling bar on card", "fg": "#8f949a", "bg": "#1d2125", "kind": "ui"},
+ {"name": "dark control border on card", "fg": "#8f949a", "bg": "#1d2125", "kind": "ui"}
+]}

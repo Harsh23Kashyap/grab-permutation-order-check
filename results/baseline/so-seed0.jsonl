@@ -1,0 +1,10 @@
+{"method": "so", "seed": 0, "epoch": 1, "train_loss": 0.3091804627169587, "train_acc": 0.9135666666666666, "test_loss": 0.3172169163111187, "test_acc": 0.9102, "max_prefix_norm": null, "seconds": 1.021}
+{"method": "so", "seed": 0, "epoch": 2, "train_loss": 0.295798080649692, "train_acc": 0.91765, "test_loss": 0.3113161840585113, "test_acc": 0.9141, "max_prefix_norm": 1201.8081304612333, "seconds": 1.007}
+{"method": "so", "seed": 0, "epoch": 3, "train_loss": 0.288355020172388, "train_acc": 0.9205166666666666, "test_loss": 0.3083678157749593, "test_acc": 0.9146, "max_prefix_norm": 375.4641542108536, "seconds": 1.008}
+{"method": "so", "seed": 0, "epoch": 4, "train_loss": 0.2835639483775694, "train_acc": 0.9217666666666666, "test_loss": 0.30697149378555166, "test_acc": 0.9144, "max_prefix_norm": 364.2982223534874, "seconds": 1.005}
+{"method": "so", "seed": 0, "epoch": 5, "train_loss": 0.2802250253557737, "train_acc": 0.9226333333333333, "test_loss": 0.30642830948600475, "test_acc": 0.9147, "max_prefix_norm": 360.52476442761747, "seconds": 1.025}
+{"method": "so", "seed": 0, "epoch": 6, "train_loss": 0.27776328913678117, "train_acc": 0.9232, "test_loss": 0.30636597701391194, "test_acc": 0.9146, "max_prefix_norm": 358.72255089987794, "seconds": 1.009}
+{"method": "so", "seed": 0, "epoch": 7, "train_loss": 0.27586714336080487, "train_acc": 0.9238666666666666, "test_loss": 0.3065779478075122, "test_acc": 0.9147, "max_prefix_norm": 357.5016584833018, "seconds": 1.005}
+{"method": "so", "seed": 0, "epoch": 8, "train_loss": 0.2743540519478965, "train_acc": 0.9246, "test_loss": 0.3069458167456729, "test_acc": 0.9156, "max_prefix_norm": 356.58750981770385, "seconds": 1.02}
+{"method": "so", "seed": 0, "epoch": 9, "train_loss": 0.27311101653626546, "train_acc": 0.9246833333333333, "test_loss": 0.3074000150296682, "test_acc": 0.9153, "max_prefix_norm": 355.8638661188636, "seconds": 1.028}
+{"method": "so", "seed": 0, "epoch": 10, "train_loss": 0.2720650473842076, "train_acc": 0.9246666666666666, "test_loss": 0.3078989041515446, "test_acc": 0.9148, "max_prefix_norm": 355.2703591890605, "seconds": 1.024}

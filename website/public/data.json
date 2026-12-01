@@ -1,0 +1,233 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "On 7 of 7 fresh seeds, GraB's training loss at epoch 10 was lower than random reshuffling's on MNIST logistic regression.",
+   "display_values": [
+    "7",
+    "10"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The mean gap (random reshuffling minus GraB) was 0.0287, with a 95% interval of 0.0220 to 0.0354 and a sign test p = 0.0156.",
+   "display_values": [
+    "0.0287",
+    "95",
+    "0.0220",
+    "0.0354",
+    "0.0156"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "GraB's largest prefix-sum norm of centered gradients was below random reshuffling's on 7 of 7 seeds (about 181 to 192 against 488 to 556).",
+   "display_values": [
+    "7",
+    "181",
+    "192",
+    "488",
+    "556"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "GraB's test accuracy was higher by 0.62 percentage points on average (range 0.31 to 0.90) over 7 seeds.",
+   "display_values": [
+    "0.62",
+    "0.31",
+    "0.90",
+    "7"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "Shuffle once beat random reshuffling on 5 of 7 seeds at 10 epochs, unlike the paper's 100-epoch figure; our runs are shorter and our shuffle once uses a real shuffle.",
+   "display_values": [
+    "5",
+    "7",
+    "10",
+    "100"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "An independent validator passed 9 of 9 checks and rejected 7 of 7 corrupted inputs.",
+   "display_values": [
+    "9",
+    "7"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "A clean rerun reproduced 1,680 of 1,680 values exactly.",
+   "display_values": [
+    "1,680",
+    "1680"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "The test plan was sealed before any of the 7 cohort seeds ran.",
+   "display_values": [
+    "7"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "This is a NumPy reimplementation run for 10 of the paper's 100 epochs; the released PyTorch script was not run.",
+   "display_values": [
+    "10",
+    "100"
+   ]
+  }
+ ],
+ "seeds": [
+  {
+   "seed": 1000,
+   "D": 0.03595260209765516,
+   "train_loss": {
+    "rr": 0.2720372471761965,
+    "grab": 0.23608464507854132,
+    "so": 0.2709120753597632
+   },
+   "test_acc": {
+    "rr": 0.9173,
+    "grab": 0.9258,
+    "so": 0.9174
+   },
+   "max_prefix_norm": {
+    "rr": 555.612729541283,
+    "grab": 188.17708655579028,
+    "so": 360.7958723222675
+   }
+  },
+  {
+   "seed": 1001,
+   "D": 0.022093018409522158,
+   "train_loss": {
+    "rr": 0.2577513817183339,
+    "grab": 0.23565836330881174,
+    "so": 0.25759285824345324
+   },
+   "test_acc": {
+    "rr": 0.9206,
+    "grab": 0.9258,
+    "so": 0.92
+   },
+   "max_prefix_norm": {
+    "rr": 518.2086923413228,
+    "grab": 180.66174101689333,
+    "so": 356.8503949295782
+   }
+  },
+  {
+   "seed": 1002,
+   "D": 0.024729648227396372,
+   "train_loss": {
+    "rr": 0.26056818614072474,
+    "grab": 0.23583853791332837,
+    "so": 0.26231351401742403
+   },
+   "test_acc": {
+    "rr": 0.9221,
+    "grab": 0.9261,
+    "so": 0.9175
+   },
+   "max_prefix_norm": {
+    "rr": 487.951689018803,
+    "grab": 187.8825997347165,
+    "so": 366.4605068003281
+   }
+  },
+  {
+   "seed": 1003,
+   "D": 0.02611036053590851,
+   "train_loss": {
+    "rr": 0.26195437597673804,
+    "grab": 0.23584401544082953,
+    "so": 0.25961757065835384
+   },
+   "test_acc": {
+    "rr": 0.9203,
+    "grab": 0.9255,
+    "so": 0.9176
+   },
+   "max_prefix_norm": {
+    "rr": 495.092829402997,
+    "grab": 187.1876786808742,
+    "so": 360.03117023586316
+   }
+  },
+  {
+   "seed": 1004,
+   "D": 0.019505526057971734,
+   "train_loss": {
+    "rr": 0.25538872531636525,
+    "grab": 0.23588319925839352,
+    "so": 0.27855936107183493
+   },
+   "test_acc": {
+    "rr": 0.9232,
+    "grab": 0.9263,
+    "so": 0.91
+   },
+   "max_prefix_norm": {
+    "rr": 529.0326248040099,
+    "grab": 192.2841694770455,
+    "so": 355.1111420924959
+   }
+  },
+  {
+   "seed": 1005,
+   "D": 0.03628977686928897,
+   "train_loss": {
+    "rr": 0.272303811967607,
+    "grab": 0.23601403509831803,
+    "so": 0.26176216508429795
+   },
+   "test_acc": {
+    "rr": 0.9175,
+    "grab": 0.9259,
+    "so": 0.9196
+   },
+   "max_prefix_norm": {
+    "rr": 506.63442438415393,
+    "grab": 182.87810088546948,
+    "so": 364.55306648082575
+   }
+  },
+  {
+   "seed": 1006,
+   "D": 0.03610497206172694,
+   "train_loss": {
+    "rr": 0.2725891288685884,
+    "grab": 0.23648415680686144,
+    "so": 0.2605893638558475
+   },
+   "test_acc": {
+    "rr": 0.9151,
+    "grab": 0.9241,
+    "so": 0.9202
+   },
+   "max_prefix_norm": {
+    "rr": 511.75422033476667,
+    "grab": 189.76666731559052,
+    "so": 339.57333639229233
+   }
+  }
+ ],
+ "primary": {
+  "mean_D": 0.028683700608495694,
+  "ci95": [
+   0.02197514485726305,
+   0.03539225635972834
+  ],
+  "seeds_D_positive": 7,
+  "sign_test_p_two_sided": 0.015625
+ },
+ "n_seeds": 7,
+ "data_sha256": "001182da407707e0249dc1beb214ddfe61b761f2b4403bcbc3580b7320cb5644"
+}

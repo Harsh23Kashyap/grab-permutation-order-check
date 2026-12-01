@@ -1,0 +1,64 @@
+{
+ "dev_seeds": [
+  0,
+  1
+ ],
+ "dev_D_epoch10": [
+  0.02932580978958066,
+  0.02978023396911844
+ ],
+ "rr_within_run_sd_ep5_10": [
+  0.0027941507200911642,
+  0.005510823777848416
+ ],
+ "grab_within_run_sd_ep5_10": [
+  0.004498217792989181,
+  0.004248836642885828
+ ],
+ "assumed_sd_of_D": 0.010009041570837596,
+ "precision_floor_halfwidth": 0.005,
+ "by_n": [
+  {
+   "n": 2,
+   "ci95_halfwidth": 0.08993,
+   "sign_test_two_sided_p_if_all_positive": 0.5
+  },
+  {
+   "n": 3,
+   "ci95_halfwidth": 0.02487,
+   "sign_test_two_sided_p_if_all_positive": 0.25
+  },
+  {
+   "n": 4,
+   "ci95_halfwidth": 0.01592,
+   "sign_test_two_sided_p_if_all_positive": 0.125
+  },
+  {
+   "n": 5,
+   "ci95_halfwidth": 0.01243,
+   "sign_test_two_sided_p_if_all_positive": 0.0625
+  },
+  {
+   "n": 6,
+   "ci95_halfwidth": 0.01051,
+   "sign_test_two_sided_p_if_all_positive": 0.03125
+  },
+  {
+   "n": 7,
+   "ci95_halfwidth": 0.00926,
+   "sign_test_two_sided_p_if_all_positive": 0.015625
+  },
+  {
+   "n": 8,
+   "ci95_halfwidth": 0.00837,
+   "sign_test_two_sided_p_if_all_positive": 0.0078125
+  },
+  {
+   "n": 9,
+   "ci95_halfwidth": 0.00769,
+   "sign_test_two_sided_p_if_all_positive": 0.00390625
+  }
+ ],
+ "smallest_n_clearing_both": null,
+ "can_show_ordering": true
+}

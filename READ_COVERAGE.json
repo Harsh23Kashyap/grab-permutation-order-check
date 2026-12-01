@@ -1,0 +1,103 @@
+{
+ "paper": {
+  "title": "GraB: Finding Provably Better Data Permutations than Random Reshuffling",
+  "version": "arXiv 2205.10733v3",
+  "url": "https://arxiv.org/abs/2205.10733v3",
+  "pdf_sha256": "06cf1f426956b59cd3079ca6fcef0f3852040e1e2bd9887f4722271d31a14f6b"
+ },
+ "depth": "express",
+ "sections_read": [
+  "Abstract",
+  "1 Introduction",
+  "5 GraB: SGD with Gradient Balancing for Good Data Permutation (Algorithms 4, 5, 6; Theorems 3 and 4)",
+  "6 Experiment (Convergence Speedup, Ablation: are good permutations fixed?, granularity of ordering)",
+  "7 Conclusion",
+  "Appendix A Experimental Details (Setup, Hyperparameters, Gradient Accumulation)"
+ ],
+ "pages_total": 35,
+ "pages_read": 9,
+ "pages_skimmed": 26,
+ "pages_read_list": [
+  1,
+  2,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  14
+ ],
+ "figures_total": 4,
+ "figures_inspected": [
+  "Figure 2(a) Logistic Regression on MNIST, four panels (training loss vs epoch, vs time; validation accuracy vs epoch, vs time), inspected as source PNGs",
+  "Figure 3(b) logistic regression/MNIST ablation, two panels, inspected as source PNGs"
+ ],
+ "code": {
+  "repo": "https://github.com/EugeneLYC/GraB",
+  "commit": "5eafc137c0f4274cec9c27c47e48a9c5043e8d35",
+  "license": "MIT",
+  "files_read": [
+   {
+    "path": "neurips22/README.md",
+    "lines": 43
+   },
+   {
+    "path": "neurips22/examples/vision/lg_mnist.sh",
+    "lines": 27
+   },
+   {
+    "path": "neurips22/examples/vision/train_logreg_mnist.py",
+    "lines": 163
+   },
+   {
+    "path": "neurips22/src/dmsort/algo.py",
+    "lines": 165
+   },
+   {
+    "path": "neurips22/src/dmsort/utils.py",
+    "lines": 53
+   },
+   {
+    "path": "neurips22/examples/vision/utils.py",
+    "lines": 140
+   },
+   {
+    "path": "neurips22/examples/vision/visionmodel.py",
+    "lines": 40
+   },
+   {
+    "path": "README.md",
+    "lines": 80
+   },
+   {
+    "path": "LICENSE",
+    "lines": 5
+   }
+  ]
+ },
+ "excluded": [
+  {
+   "path": "pages 3-5",
+   "reason": "herding framework and offline theory; skimmed, not on the reproduced path"
+  },
+  {
+   "path": "pages 12-13, 15-35",
+   "reason": "references and convergence proofs; skimmed"
+  },
+  {
+   "path": "neurips22/examples/nlp, train_lenet_cifar.py, models/",
+   "reason": "other experiments, not reproduced"
+  },
+  {
+   "path": "src/orderedsampler",
+   "reason": "practical sampler package; the paper's experiments use neurips22/src/dmsort"
+  }
+ ],
+ "open_questions": [
+  "Figure 2(a) curves appear to be one run per method; the paper states no seed count or error bars",
+  "Which learning rate from {0.1, 0.01, 0.001, 0.0001} was used for MNIST; lg_mnist.sh sets 0.01",
+  "Time per epoch on this laptop CPU is unmeasured",
+  "Exact final values are read off plots, not given in a table"
+ ]
+}

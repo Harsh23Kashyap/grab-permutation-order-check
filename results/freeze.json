@@ -1,0 +1,15 @@
+{
+ "label": "protocol",
+ "sealed_at": "2026-12-01T17:39:51+0530",
+ "files": {
+  "PROTOCOL.md": "c001faf44d5d40e010dc58bea4ac8299cb6322b30755a86828a0c6d41eb25472",
+  "environment/pyproject.toml": "bb6a0bbddc7e6bddd6f64cd9c9291f45ebcdc09380ddd187b02199a4337be3a7",
+  "environment/uv.lock": "f38c91b4ad2de25fd0c8bdc8b73fd36347b349901e9717304ba2e70c2b8b7801",
+  "scripts/power_check.py": "e7739c4af6c3858930f5f6903bf3b8765fdf7355147ab06ae353950a533f530a",
+  "scripts/run_baseline.py": "0c5a0c64c8467225a659a24db741b66c2a8ba11d52d7e82490e00f0e3c333fc8",
+  "scripts/run_extension.py": "815d0f1af02f0160818e8ec589abc26d44c7ad7b716b1f24b4e1bbf0245eaeb4",
+  "src/grab_lr.py": "bdafa078d5b4f8f38c3eb3eaf27fc2aa3fdbd8562c20422ac7656b45fdbd0a41",
+  "tests/test_grab_lr.py": "6985bce9d90555a09b15519778b683dc6cf51a57d2f85274c32e50b45c403777",
+  "tests/test_run_extension.py": "343f044254215989917802ab7f535e10b8f4dbf6db5fb073b20e330930e64b89"
+ }
+}

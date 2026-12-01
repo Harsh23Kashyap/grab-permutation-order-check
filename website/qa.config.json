@@ -1,0 +1,17 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["study-051-bench"],
+  "colorSchemes": ["light", "dark"],
+  "steps": [
+    {"name": "choose seed 1003", "actions": [{"click": "[data-seed='1003']"}], "expect": [{"text": ["#sheet-title", "seed 1003"]}]},
+    {"name": "compare with shuffle once", "actions": [{"click": "[data-compare=so]"}], "expect": [{"text": ["#sheet thead", "Shuffle once"]}]},
+    {"name": "compare with random reshuffling", "actions": [{"click": "[data-compare=rr]"}], "expect": [{"text": ["#verdict", "random reshuffling"]}]},
+    {"name": "open limits", "actions": [{"click": "details:nth-of-type(2) summary"}], "expect": [{"visible": "details:nth-of-type(2) p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "minTabStops": 8
+}

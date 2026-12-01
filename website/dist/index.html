@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>GraB against random reshuffling: an independent check on MNIST logistic regression</title>
+  <meta name="description" content="An independent rerun of the GraB example-ordering result on MNIST logistic regression, with a seed bench that compares GraB, random reshuffling and shuffle once.">
+  <script type="module" crossorigin src="/grab-permutation-order-check/assets/main-wcfF3cXv.js"></script>
+  <link rel="stylesheet" crossorigin href="/grab-permutation-order-check/assets/main-C7nLoL1c.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <main id="main">
+    <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
+    <div id="error" hidden>
+      <p>The saved results could not be loaded. The page reads one file, data.json, built from the validated runs; it was missing or unreadable.</p>
+      <button id="retry" type="button">Retry</button>
+    </div>
+    <div id="app" hidden>
+      <header class="lead">
+        <div class="lead-text">
+          <p class="kicker">Independent study of a NeurIPS paper by Yucheng Lu, Wentao Guo and Christopher De Sa</p>
+          <h1>Does a balanced data order train logistic regression faster than random reshuffling?</h1>
+          <p class="paper-line"><strong>What the paper showed.</strong> GraB orders each epoch's examples so the running sum of their centered gradients stays near zero. On MNIST logistic regression its Figure 2(a) shows lower training loss than random reshuffling, and random reshuffling lower than shuffle once.</p>
+          <p class="finding"><strong>What we found, MNIST logistic regression at 10 epochs:</strong> <span id="lead-finding"></span></p>
+          <p class="control"><strong>Control:</strong> random reshuffling with the same pairs, optimizer, learning rate and initialization, paired with GraB by seed.</p>
+        </div>
+        <figure class="ledger card" aria-labelledby="ledger-cap">
+          <figcaption id="ledger-cap"><span class="label">Saved example</span> <span id="ledger-title"></span></figcaption>
+          <div id="ledger"></div>
+          <p class="note" id="ledger-note"></p>
+          <a class="button primary" href="#bench">Open the seed bench</a>
+        </figure>
+      </header>
+
+      <section class="halves" aria-label="The paper and our study">
+        <article class="half card">
+          <h2>The paper: GraB on MNIST logistic regression, 100 epochs</h2>
+          <p><strong>What it set out to do.</strong> Random reshuffling is the default order for SGD. The paper asks whether a chosen order can do provably better, and proposes GraB, which picks the next epoch's order online from the gradients it has already computed.</p>
+          <p><strong>Method in plain terms.</strong> Each step, GraB takes a centered gradient and decides whether to place its example near the front or near the back of the next epoch, choosing the sign that keeps the running sum small. A small running sum means every prefix of the epoch is a close stand-in for the full gradient.</p>
+          <h3>Our reproduction of it: NumPy, 10 of the 100 epochs</h3>
+          <p><strong>What we reproduced.</strong> The released code is PyTorch; we reimplemented the same loop in NumPy (same model, normalization, optimizer, pair granularity and balancing rule) and ran 10 of the paper's 100 epochs. The released PyTorch script was not run.</p>
+          <p><strong>How close we came.</strong> The paper's main ordering for this task, GraB below random reshuffling, held on 7 of 7 seeds. The paper reads its values from a figure with no table, so we compare orderings, not exact losses. One secondary ordering differed in our shorter setup; it is reported in our half.</p>
+        </article>
+        <article class="half card">
+          <h2>Our study: GraB against random reshuffling, 7 sealed seeds, 10 epochs</h2>
+          <p>The test plan was sealed before any of the 7 cohort seeds ran. On 7 of 7 seeds, GraB's training loss at epoch 10 was lower than random reshuffling's. The mean gap was 0.0287, with a 95% interval of 0.0220 to 0.0354 and a sign test p = 0.0156.</p>
+          <p><strong>Mechanism.</strong> GraB's largest prefix-sum norm of centered gradients was below random reshuffling's on 7 of 7 seeds, about 181 to 192 against 488 to 556.</p>
+          <p><strong>Test accuracy.</strong> GraB was higher by 0.62 percentage points on average (range 0.31 to 0.90) over 7 seeds.</p>
+          <h3>Shuffle once at 10 epochs, with a per-seed shuffle</h3>
+          <p>Shuffle once had lower training loss than random reshuffling on 5 of 7 seeds at 10 epochs. The paper's 100-epoch figure shows the reverse. Our setup differs in two ways: our runs stop at 10 of 100 epochs, and our shuffle once shuffles the data once per seed, where the released code forms its pairs from the file order. We did not test which difference explains it.</p>
+          <h3>Checks on our runs</h3>
+          <p>An independent validator passed 9 of 9 checks and rejected 7 of 7 corrupted inputs. A clean rerun reproduced 1,680 of 1,680 values exactly.</p>
+        </article>
+      </section>
+
+      <section id="bench" class="bench" aria-labelledby="bench-h">
+        <h2 id="bench-h">Seed bench: MNIST logistic regression, epoch 10, 7 cohort seeds</h2>
+        <p class="note">Pick a seed, read its evidence, compare GraB with random reshuffling or shuffle once, and export the comparison. Every value is read from the validated runs.</p>
+        <div class="bench-grid">
+          <div class="seed-col">
+            <h3 id="seed-h">Seeds</h3>
+            <div id="seed-list" class="seed-list" role="group" aria-labelledby="seed-h"></div>
+            <div class="playback">
+              <button id="play" type="button" class="button">Step through seeds</button>
+              <button id="pause" type="button" class="button">Pause</button>
+              <p id="playstate" class="note" aria-live="polite">paused</p>
+            </div>
+          </div>
+          <div class="sheet card">
+            <h3 id="sheet-title">Evidence</h3>
+            <div class="compare" role="group" aria-label="Compare GraB with">
+              <span class="label">Compare GraB with</span>
+              <button type="button" class="button" data-compare="rr">Random reshuffling</button>
+              <button type="button" class="button" data-compare="so">Shuffle once</button>
+            </div>
+            <div id="sheet" class="scroll-region" role="region" aria-label="Evidence table" tabindex="0"></div>
+            <p id="verdict" class="verdict"></p>
+            <div id="sheet-ledger"></div>
+            <button id="export" type="button" class="button primary">Export this comparison</button>
+            <p class="note">The export is a JSON file with the package version, the data hash and the claim ids. <code>python3 website/tools/check_export.py file.json</code> checks it against the published data.</p>
+          </div>
+        </div>
+        <figure class="card chart-card" aria-labelledby="chart-cap">
+          <figcaption id="chart-cap"><span class="label">Measured</span> Gap D per seed (random reshuffling loss minus GraB loss at epoch 10), with the mean and 95% interval</figcaption>
+          <div id="chart"></div>
+        </figure>
+      </section>
+
+      <section class="disclosures" aria-label="Details">
+        <details>
+          <summary>Methods</summary>
+          <p>Logistic regression on MNIST trained by SGD with momentum, gradients computed over pairs of examples. Three orders per seed: random reshuffling (a fresh random order each epoch), shuffle once (one random order reused every epoch) and GraB (the balanced order). Primary endpoint: D, random reshuffling training loss minus GraB training loss over all training images at epoch 10, paired by seed. The plan, the seeds and the tolerance were sealed before the cohort ran.</p>
+        </details>
+        <details>
+          <summary>Limits</summary>
+          <p>This is a NumPy reimplementation run for 10 of the paper's 100 epochs; the released PyTorch script was not run. One dataset, one convex model, one machine. With 7 seeds the sign test cannot go below p = 0.0156. The paper's values come from a figure, so only orderings are compared. The MNIST license was not verified.</p>
+        </details>
+        <details>
+          <summary>Evidence</summary>
+          <ul>
+            <li>Primary and per-seed values: results/extension-summary.json, from the raw per-epoch logs in results/extension/.</li>
+            <li>Validation: results/extension-validation.json (separately implemented local validation).</li>
+            <li>Clean rerun: results/rerun.json.</li>
+            <li>Sealed plan: PROTOCOL.md and results/freeze.json.</li>
+            <li>Claim texts: claims.json; this page loads only data.json, which the build writes from those files and a projection check compares back.</li>
+          </ul>
+        </details>
+        <details>
+          <summary>Sources and licenses</summary>
+          <ul>
+            <li>Paper: Yucheng Lu, Wentao Guo, Christopher De Sa, "GraB: Finding Provably Better Data Permutations than Random Reshuffling", NeurIPS, <a href="https://arxiv.org/abs/2205.10733">arXiv 2205.10733</a>.</li>
+            <li>Released code: <a href="https://github.com/EugeneLYC/GraB">EugeneLYC/GraB</a>, MIT license. Not run here; our loop is a fresh NumPy implementation.</li>
+            <li>Data: MNIST (LeCun, Cortes and Burges). License not verified.</li>
+            <li>Design review method: Unslop by Damir Sokolovsky, CC BY 4.0.</li>
+          </ul>
+        </details>
+      </section>
+    </div>
+  </main>
+  <footer>
+    <p>Built by Harsh Kashyap.</p>
+    <p>An independent study of GraB: Finding Provably Better Data Permutations than Random Reshuffling; not affiliated with or endorsed by its authors.</p>
+  </footer>
+<p style="padding:1rem;text-align:center;font:inherit"><a href="https://github.com/Harsh23Kashyap/grab-permutation-order-check">Source and supplied research evidence</a></p></body>
+</html>
