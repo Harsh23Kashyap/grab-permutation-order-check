@@ -1,6 +1,5 @@
 # Paper selection
 
-Speed-first rule (Harsh, 1 Dec): at most 2 candidates, take the first that passes the gate. Candidate 1 passed, so I gave candidate 2 only a metadata and license check. The pre-screen file `tracker/eligibility/christopher-de-sa-cornell.json` does not exist (checked 2026-12-01), so there was nothing to verify against.
 
 Gate: CPU-only Apple laptop, free tools, pip-installable code, public data, primary experiment under 30 minutes on a CPU at a scale where the effect still shows, and no compile-from-source step or wall-clock timing claim at the center.
 
