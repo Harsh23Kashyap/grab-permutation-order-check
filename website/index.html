@@ -38,8 +38,8 @@
       <section class="halves" aria-label="The paper and our study">
         <article class="half card">
           <h2>The paper: GraB on MNIST logistic regression, 100 epochs</h2>
-          <p><strong>What it set out to do.</strong> Random reshuffling is the default order for SGD. The paper asks whether a chosen order can do provably better, and proposes GraB, which picks the next epoch's order online from the gradients it has already computed.</p>
-          <p><strong>Method in plain terms.</strong> Each step, GraB takes a centered gradient and decides whether to place its example near the front or near the back of the next epoch, choosing the sign that keeps the running sum small. A small running sum means every prefix of the epoch is a close stand-in for the full gradient.</p>
+          <p><strong>Research question.</strong> Random reshuffling is the default order for SGD. The paper asks whether a chosen order can do provably better, and proposes GraB, which picks the next epoch's order online from the gradients it has already computed.</p>
+          <p><strong>Method.</strong> Each step, GraB takes a centered gradient and decides whether to place its example near the front or near the back of the next epoch, choosing the sign that keeps the running sum small. A small running sum means every prefix of the epoch is a close stand-in for the full gradient.</p>
           <h3>Our reproduction of it: NumPy, 10 of the 100 epochs</h3>
           <p><strong>What we reproduced.</strong> The released code is PyTorch; we reimplemented the same loop in NumPy (same model, normalization, optimizer, pair granularity and balancing rule) and ran 10 of the paper's 100 epochs. The released PyTorch script was not run.</p>
           <p><strong>How close we came.</strong> The paper's main ordering for this task, GraB below random reshuffling, held on 7 of 7 seeds. The paper reads its values from a figure with no table, so we compare orderings, not exact losses. One secondary ordering differed in our shorter setup; it is reported in our half.</p>
@@ -80,7 +80,7 @@
             <p id="verdict" class="verdict"></p>
             <div id="sheet-ledger"></div>
             <button id="export" type="button" class="button primary">Export this comparison</button>
-            <p class="note">The export is a JSON file with the package version, the data hash and the claim ids. <code>python3 website/tools/check_export.py file.json</code> checks it against the published data.</p>
+            <p class="note">The JSON export includes the package version, data hash and claim IDs. <code>python3 website/tools/check_export.py file.json</code> checks it against the published data.</p>
           </div>
         </div>
         <figure class="card chart-card" aria-labelledby="chart-cap">

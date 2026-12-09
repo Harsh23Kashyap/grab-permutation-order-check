@@ -133,10 +133,10 @@
   "website/dist/assets/main-C7nLoL1c.css": "6c94f9d0faac040e62c1ddf23615d5f25d5146365efd74eba7531150fd74b4a4",
   "website/dist/assets/main-wcfF3cXv.js": "76adbf7396b97d95bb30fcea718151a4e3d0820d7ca043bb927d9d0eb28befdf",
   "website/dist/data.json": "91e89a3a27a791fea020e8f9ba7fdab664caac13f2beef58de44e57016d6f446",
-  "website/dist/index.html": "ae2757d566e5deb2caa3d28432a594fb8473f911edd9d25fac7d28bc02622b50",
+  "website/dist/index.html": "6464f1cf7f1ff698ef23cfb23ad79e7d6464e474a2de93d2abb5cb1c3a6e4554",
   "website/dist/mobile-case-access.css": "578e9639cd09eb42af3f38b9b47e1533267c541190dc38ebe4470cebfc6aa230",
   "website/dist/mobile-case-access.js": "68a0df2d13721ec8745c0e283119d7dfc59bc6c7e0f9b094eddc1b75bb8efe3c",
-  "website/index.html": "6e49b8e7b9906fdf88d3ca8297a35b11c29df2d1c70e9dfc25d499289a506746",
+  "website/index.html": "f851030887f4b2551d4f132efa1a9a4c840bd055c568bd3578f8adb31f33ea15",
   "website/package-lock.json": "2eb9bf10d8771b59f20941cc9eb16c4ed5cf724efdfff29933cd8a633bd87e12",
   "website/package.json": "b5773b3f9b5a197f1ffd5c5bd3c91c7907052cd5421623dee36b83d7c2d2af10",
   "website/palette.json": "c1b7287e0d22cb03863a038566c00d9ece27fa7b5a3dfd779ea6f92fcccff21c",
@@ -153,5 +153,5 @@
   "website/src/site.css": "64e9d3ad256e0e738640c9dd5da7f97e2b06bf0ee2ae6192b0511622b4ebdad2",
   "website/tools/check_export.py": "95a6882ac368938696dd979af3950ca9b8894235c2844429e32ff30c339ac7ee",
   "website/tsconfig.json": "24d472718df07f65d8cbebe7ea2462276ec309992bf73570b922a7dbab8576d9",
-  "website/vite.config.ts": "407b68b9750ce3756c8faa6354f09863f1df544f55a2cf5a1815e2e16163bbbb"
+  "website/vite.config.ts": "1b9b45f1d4f34b01959aae1a3e6251ccc27cda4a31690a8ec45362c7630859c9"
 }
