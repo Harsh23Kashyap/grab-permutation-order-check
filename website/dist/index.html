@@ -40,15 +40,15 @@
         <article class="half card">
           <h2>The paper: GraB on MNIST logistic regression, 100 epochs</h2>
           <p><strong>Research question.</strong> Random reshuffling is the default order for SGD. The paper asks whether a chosen order can do provably better, and proposes GraB, which picks the next epoch's order online from the gradients it has already computed.</p>
-          <p><strong>Method.</strong> Each step, GraB takes a centered gradient and decides whether to place its example near the front or near the back of the next epoch, choosing the sign that keeps the running sum small. A small running sum means every prefix of the epoch is a close stand-in for the full gradient.</p>
+          <p><strong>Method.</strong> Each step, GraB takes a centered gradient and decides whether to place its example near the front or near the back of the next epoch, choosing the sign that keeps the running sum small. A smaller running sum keeps the average gradient over an early part of the epoch closer to the full gradient.</p>
           <h3>Our reproduction of it: NumPy, 10 of the 100 epochs</h3>
           <p><strong>What we reproduced.</strong> The released code is PyTorch; we reimplemented the same loop in NumPy (same model, normalization, optimizer, pair granularity and balancing rule) and ran 10 of the paper's 100 epochs. The released PyTorch script was not run.</p>
-          <p><strong>How close we came.</strong> The paper's main ordering for this task, GraB below random reshuffling, held on 7 of 7 seeds. The paper reads its values from a figure with no table, so we compare orderings, not exact losses. One secondary ordering differed in our shorter setup; it is reported in our half.</p>
+          <p><strong>How close we came.</strong> The paper's main ordering for this task, GraB below random reshuffling, held on 7 of 7 seeds. The paper shows these losses in a figure. We compared which method had lower loss. The shorter run reversed one secondary comparison, between shuffle once and random reshuffling.</p>
         </article>
         <article class="half card">
           <h2>Our study: GraB against random reshuffling, 7 sealed seeds, 10 epochs</h2>
           <p>The test plan was sealed before any of the 7 cohort seeds ran. On 7 of 7 seeds, GraB's training loss at epoch 10 was lower than random reshuffling's. The mean gap was 0.0287, with a 95% interval of 0.0220 to 0.0354 and a sign test p = 0.0156.</p>
-          <p><strong>Mechanism.</strong> GraB's largest prefix-sum norm of centered gradients was below random reshuffling's on 7 of 7 seeds, about 181 to 192 against 488 to 556.</p>
+          <p><strong>Gradient balance.</strong> GraB's largest prefix-sum norm of centered gradients was below random reshuffling's on 7 of 7 seeds, about 181 to 192 against 488 to 556.</p>
           <p><strong>Test accuracy.</strong> GraB was higher by 0.62 percentage points on average (range 0.31 to 0.90) over 7 seeds.</p>
           <h3>Shuffle once at 10 epochs, with a per-seed shuffle</h3>
           <p>Shuffle once had lower training loss than random reshuffling on 5 of 7 seeds at 10 epochs. The paper's 100-epoch figure shows the reverse. Our setup differs in two ways: our runs stop at 10 of 100 epochs, and our shuffle once shuffles the data once per seed, where the released code forms its pairs from the file order. We did not test which difference explains it.</p>
