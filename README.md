@@ -2,6 +2,9 @@
 
 An independent study of the paper "GraB: Finding Provably Better Data Permutations than Random Reshuffling" (arXiv 2205.10733v3, NeurIPS 2022). We reimplemented the logistic regression on MNIST experiment from its Figure 2(a) in NumPy, sealed a test plan, ran it on 7 fresh seeds, validated the outputs with separate code and reran everything once from a clean start. A small website shows the result for each seed.
 
+- [Live study and interactive explorer](https://harsh23kashyap.github.io/grab-permutation-order-check/)
+- [GitHub repository](https://github.com/Harsh23Kashyap/grab-permutation-order-check)
+
 ## Question
 
 Does GraB's ordering of training examples give lower full training loss than random reshuffling (RR) at epoch 10, on every seed, with a 95% interval whose half-width is under 0.010?
