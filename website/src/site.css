@@ -12,6 +12,7 @@
 }
 
 [hidden] { display: none !important; }
+.skip { background: var(--card); color: var(--ink); }
 html { background: var(--paper); color: var(--ink); font-family: var(--text); font-size: 100%; line-height: 1.6; }
 ::selection { background: var(--ci); }
 main, footer { max-width: 72rem; margin: 0 auto; padding: 0 24px; }
