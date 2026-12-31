@@ -109,3 +109,7 @@ footer { border-top: 1px solid var(--line); padding-top: 16px; padding-bottom: 3
 
 #status { font-family: var(--head); font-size: 0.875rem; color: var(--muted); margin: 16px 0 0; }
 .lead p { hyphens: manual; }
+
+@media (max-width: 360px) {
+  .note code { white-space: normal; word-break: break-all; }
+}
