@@ -122,13 +122,17 @@ function render(raw: StudyData): void {
     drawChart();
   }
 
+  const compactGap = matchMedia("(max-width: 740px)");
+  compactGap.onchange = drawChart;
   function drawChart(): void {
     const host = document.querySelector<HTMLElement>("#chart")!;
-    const rowH = 24, top = 12, W = 640, padL = 88, padR = 24;
+    const compact = compactGap.matches;
+    const rowH = compact ? 30 : 24, top = 12, W = compact ? 260 : 640;
+    const padL = compact ? 84 : 88, padR = 24;
     const H = top + rowH * seeds.length + 36;
     const hi = Math.max(...seeds.map((s) => s.D)) * 1.1;
     const x = (v: number) => padL + (v / hi) * (W - padL - padR);
-    const root = svg("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": `Gap D for ${seeds.length} seeds; mean ${f4(p.mean_D)}, interval ${f4(p.ci95[0])} to ${f4(p.ci95[1])}; every dot is above zero` });
+    const root = svg("svg", { viewBox: `0 0 ${W} ${H}`, class: compact ? "compact-gap" : "", role: "img", "aria-label": `Gap D for ${seeds.length} seeds; mean ${f4(p.mean_D)}, interval ${f4(p.ci95[0])} to ${f4(p.ci95[1])}; every dot is above zero` });
     const bottom = top + rowH * seeds.length;
     root.append(svg("rect", { x: x(p.ci95[0]), y: top - 4, width: x(p.ci95[1]) - x(p.ci95[0]), height: bottom - top + 8, class: "ci" }));
     root.append(svg("line", { x1: x(0), x2: x(0), y1: top - 4, y2: bottom + 4, class: "zero" }));
@@ -144,11 +148,11 @@ function render(raw: StudyData): void {
     });
     const label = (v: number, txt: string, anchor: string) => { const t = svg("text", { x: x(v), y: bottom + 24, "text-anchor": anchor, class: "axis" }); t.textContent = txt; root.append(t); };
     label(0, "0", "middle");
-    label(p.mean_D, `mean ${f4(p.mean_D)}`, "middle");
+    if (!compact) label(p.mean_D, `mean ${f4(p.mean_D)}`, "middle");
     const wrap = el("div", undefined, "scroll-region");
     wrap.setAttribute("role", "region"); wrap.setAttribute("aria-label", "Gap chart"); wrap.tabIndex = 0;
     wrap.append(root);
-    const legend = el("p", `Dots: the ${seeds.length} seeds, the chosen seed larger. Band: 95% interval ${f4(p.ci95[0])} to ${f4(p.ci95[1])}. Line at zero: no gap. Chosen seed ${current.seed}: D = ${f4(current.D)}.`, "note");
+    const legend = el("p", `Dots: the ${seeds.length} seeds, the chosen seed larger. Band: 95% interval ${f4(p.ci95[0])} to ${f4(p.ci95[1])}. Mean: ${f4(p.mean_D)}. Line at zero: no gap. Chosen seed ${current.seed}: D = ${f4(current.D)}.`, "note");
     host.replaceChildren(wrap, legend);
   }
 

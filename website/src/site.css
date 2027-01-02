@@ -113,3 +113,6 @@ footer { border-top: 1px solid var(--line); padding-top: 16px; padding-bottom: 3
 @media (max-width: 360px) {
   .note code { white-space: normal; word-break: break-all; }
 }
+
+#chart .compact-gap { min-width: 0; max-width: 30rem; }
+#chart .compact-gap text { font-size: 14px; }
